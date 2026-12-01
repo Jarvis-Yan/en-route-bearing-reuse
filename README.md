@@ -8,7 +8,7 @@ Supplementary material and saved-result analysis for **En Route Bearing Reuse fo
 - [LaTeX source](supplement/Supplement-S1.tex)
 - [Version 1.0.0 release](https://github.com/Jarvis-Yan/en-route-bearing-reuse/releases/tag/v1.0.0)
 
-S1 contains exact sensing-error definitions, geometric margins and recovery arguments, controller and adapted-control definitions, extended results, and technical provenance. Its references are self-contained. The accompanying main manuscript is being prepared for submission; this repository does not imply acceptance or publication by a conference.
+S1 contains exact sensing-error definitions, geometric margins and recovery arguments, controller and adapted-control definitions, extended results, and technical provenance. Its references are self-contained. The accompanying main manuscript was submitted to IEEE ICMA 2027 on November 21, 2026, and is pending peer review; this repository does not imply acceptance or publication by a conference.
 
 ## Reproduce the paired summaries
 
